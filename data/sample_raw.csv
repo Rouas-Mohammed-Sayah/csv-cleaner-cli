@@ -1,0 +1,6 @@
+id,department,tickets_resolved,avg_minutes
+1, Network ,14,35.0
+2,Support,22,20.5
+3,Development,9,50.0
+4,Network,14,35.0
+5,Support,,18.0
